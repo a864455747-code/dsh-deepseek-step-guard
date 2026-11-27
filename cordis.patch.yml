@@ -1,0 +1,7 @@
+# Inserts the DeepSeek step-confirmation guard into the Host loader.
+# Tunable values live in the plugin's Config; add a `config:` mapping here to
+# override them for this profile (a matching override replaces the whole config).
+- insert:
+    - id: deepseek-step-guard
+      name: dsh-deepseek-step-guard
+      config: {}

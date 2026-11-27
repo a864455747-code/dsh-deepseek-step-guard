@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek step confirmation",
+    "description": "On a DeepSeek route, every model step waits for your approval. The card stays small: one Chinese conclusion line, the tools the previous step called, and a short output excerpt, with “Continue / Skip this turn / Stop”. A step with nothing to review is not asked about at all."
+  }
+}

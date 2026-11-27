@@ -1,0 +1,25 @@
+{
+  "name": "dsh-deepseek-step-guard",
+  "version": "0.3.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Ask the user to confirm each model step of a DeepSeek-routed session, with a one-line Chinese conclusion, and skip steps that have nothing to review.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

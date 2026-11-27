@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Step confirmation gate">
+  <rect x="4.5" y="27" width="7" height="4.2" rx="1.4" fill="#5B78A8"/>
+  <rect x="12.5" y="21.6" width="7" height="9.6" rx="1.4" fill="#5B78A8"/>
+  <rect x="20.5" y="16.2" width="7" height="15" rx="1.4" fill="#5B78A8"/>
+  <circle cx="27" cy="10.6" r="6.1" fill="#2F6DF6"/>
+  <path d="M24.2 10.7 L26.2 12.7 L29.9 8.7" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
